@@ -194,7 +194,13 @@ const AppPage = () => {
                     {results.gainsByAsset.map((row) => (
                       <TableRow key={row.Asset}>
                         <TableCell component="th" scope="row" sx={{ display: 'flex', alignItems: 'center' }}>
-                          <img src={`https://cryptoicons.org/api/icon/${row.Asset.toLowerCase()}/32`} alt="" width="24" height="24" style={{ marginRight: '10px' }} onError={(e) => e.currentTarget.style.display = 'none'} />
+                          <img 
+                            src={`https://static.coincap.io/assets/icons/${row.Asset.toLowerCase()}@2x.png`}
+                            alt={`${row.Asset} icon`}
+                            width="24" 
+                            height="24" 
+                            style={{ marginRight: '10px', borderRadius: '50%' }}
+                          />
                           {row.Asset}
                         </TableCell>
                         <TableCell align="right">{typeof row.total_gain === 'number' ? row.total_gain.toFixed(2) : row.total_gain}</TableCell>
