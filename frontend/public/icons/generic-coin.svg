@@ -1,0 +1,9 @@
+<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon-Set">
+<g id="Coin">
+<path id="Vector" d="M12 2.99902C16.9706 2.99902 21 7.02845 21 11.999C21 16.9696 16.9706 20.999 12 20.999C7.02944 20.999 3 16.9696 3 11.999C3 7.02845 7.02944 2.99902 12 2.99902Z" stroke="#cccccc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_2" d="M12 16.001V16.011" stroke="#cccccc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M12 8V13C12 14.1046 12.8954 15 14 15C15.1046 15 16 14.1046 16 13C16 11.8954 15.1046 11 14 11C12.8954 11 12 10.1046 12 9C12 7.89543 11.1046 7 10 7C8.89543 7 8 7.89543 8 9" stroke="#cccccc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>
