@@ -200,6 +200,10 @@ const AppPage = () => {
                             width="24" 
                             height="24" 
                             style={{ marginRight: '10px', borderRadius: '50%' }}
+                            onError={(e) => {
+                              e.currentTarget.onerror = null; // prevent infinite loop
+                              e.currentTarget.src = "/icons/generic-coin.svg";
+                            }}
                           />
                           {row.Asset}
                         </TableCell>
